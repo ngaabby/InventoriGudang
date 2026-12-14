@@ -1,0 +1,16 @@
+{
+    "name": "ERP Mobile Sales — UD. Erick Tobing",
+    "short_name": "Sales ErickTobing",
+    "start_url": "/mobile-sales",
+    "display": "standalone",
+    "background_color": "#f4f6f9",
+    "theme_color": "#6777ef",
+    "description": "Aplikasi Mobile Sales Keliling Offline-First untuk UD. Erick Tobing",
+    "icons": [
+        {
+            "src": "/assets/img/avatar/avatar-1.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
